@@ -1,0 +1,67 @@
+#root {
+  width: 100%;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.novel-game {
+  width: 100%;
+  height: 100%;
+  background-image: url('/assets/images/sample2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.text-box {
+  width: 90%;
+  max-width: 800px;
+  padding: 40px;
+}
+
+.story-text {
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 1.8;
+  margin: 0;
+  text-align: left;
+  min-height: 80px;
+}
+
+.continue-indicator {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 20px;
+  margin-top: 20px;
+  animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.5;
+  }
+  50% {
+    transform: translateY(5px);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .text-box {
+    padding: 30px 20px;
+  }
+
+  .story-text {
+    font-size: 18px;
+  }
+}
